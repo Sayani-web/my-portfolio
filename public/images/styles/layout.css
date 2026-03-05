@@ -1,0 +1,33 @@
+
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  background-color: #deebf7;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar {
+  box-shadow: 0 2px 10px rgba(34, 151, 254, 0.1);
+  padding: 1rem 2rem;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 1px;
+
+}
+
+main {
+  flex: 1 0 auto;
+  padding-bottom: 50px;
+}
+
+footer {
+  background-color: #ffffffa2;
+  border-top: 1px solid #c22828;
+  padding: 2rem 0;
+}
